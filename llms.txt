@@ -1,0 +1,38 @@
+# Bhushan Research Group
+
+> Biomedical engineering research group at Illinois Institute of Technology (Illinois Tech), Chicago, led by Abhinav Bhushan, Associate Professor of Biomedical Engineering. The lab engineers microphysiological systems, organ-on-chip models and biosensors to understand how living tissue responds to microbes, nutrients and drugs.
+
+## Research
+
+- Colorectal cancer organoids cultured alongside gut microbes in microfluidic devices, to study the tumor–microbiome interface
+- A liver-on-chip with built-in sensors for continuous measurement
+- Adipose and liver tissue on chip, for insulin resistance and fatty liver disease
+- Biosensors, microfabrication in polymer and metal, and computational and machine-learning methods
+
+## Principal investigator
+
+Abhinav Bhushan, Associate Professor, Department of Biomedical Engineering, Illinois Institute of Technology. PhD, Louisiana State University; postdoctoral training at the University of California, Davis and Massachusetts General Hospital / Harvard Medical School. Teaches biofluid mechanics, medical devices and synthetic biology.
+
+Leadership and service:
+- Faculty advisor, Biomedical Engineering Society (BMES) student chapter, Illinois Tech
+- Founder and director, BIOMIC, a summer workshop in engineering biology with microfluidics at Illinois Tech
+- Faculty mentor, Illinois Tech iGEM synthetic biology team
+- Graduate thesis committee member in Chemical and Biological Engineering, Biology and Finance
+- Introduced generative-AI–assisted medical device ideation into the BME medical device course
+- Recipient, NSF I-Corps Site award (2020)
+- Panelist, NHGRI MorPhiC consortium community feedback sessions
+- Achievement of Commitment for Engagement with Students and Organizations, Illinois Tech (2024)
+
+Honors: NIH K99/R00 Pathway to Independence Award; NSF CAREER Award; CMBE Young Innovator Award; Digital Futures Scholar-in-Residence, KTH Royal Institute of Technology and Stockholm University (2026).
+
+## Pages
+
+- [Home](https://bhushan-group.github.io/)
+- [Research](https://bhushan-group.github.io/research.html)
+- [Publications](https://bhushan-group.github.io/publications.html)
+- [People, including the PI's leadership and service](https://bhushan-group.github.io/people.html)
+- [Teaching](https://bhushan-group.github.io/teaching.html)
+- [News](https://bhushan-group.github.io/news.html)
+- [Join the lab](https://bhushan-group.github.io/join.html)
+
+Contact: abhushan@iit.edu

@@ -349,6 +349,10 @@ h3 { font-size: 20px; font-weight: 600; line-height: 1.25; margin: 0; }
 .avatar-sm { width: 64px; height: 64px; font-size: 20px; }
 .pi-role { font-family: var(--sans); font-size: 16px; color: var(--muted); margin: 6px 0 16px; }
 .pi .links-row { margin-bottom: 20px; }
+.pi-service { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--rule); max-width: 38em; }
+.pi-service h3 { font-size: 20px; margin: 0 0 12px; }
+.pi-service ul { margin: 0; padding-left: 1.2em; }
+.pi-service li { font-size: 17px; line-height: 1.55; color: var(--ink-2); margin-bottom: 8px; }
 @media (max-width: 720px) { .pi { grid-template-columns: 1fr; gap: 24px; } .avatar-lg { width: 120px; height: 120px; font-size: 34px; } }
 .people-group + .people-group { margin-top: 72px; }
 .people-group h2 { margin-bottom: 28px; }
