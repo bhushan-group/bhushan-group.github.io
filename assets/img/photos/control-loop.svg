@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="loopTitle loopDesc">
+  <title id="loopTitle">Closed-loop control of a tissue chip</title>
+  <desc id="loopDesc">A tissue chip sends its output to an on-chip sensor. The sensor reading is compared with a target, a controller decides the next culture conditions, and a pump feeds them back into the chip.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#0C3A42"/>
+      <stop offset="100%" stop-color="#05171C"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CFF4F8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4FA9B4" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="tissue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE6F0"/>
+      <stop offset="100%" stop-color="#F48FB5"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="head" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#6BD8EE"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <!-- Tissue chip -->
+  <g transform="translate(70 70)">
+    <rect width="260" height="150" rx="22" fill="url(#glass)" stroke="#9BE6EE" stroke-width="2"/>
+    <rect x="28" y="52" width="204" height="46" rx="12" fill="#0A2E35" stroke="#6CC4D0" stroke-width="1.5"/>
+    <rect x="34" y="58" width="192" height="16" rx="6" fill="url(#tissue)"/>
+    <g fill="#B6EDF2" opacity="0.85">
+      <circle cx="60" cy="86" r="3"/><circle cx="96" cy="88" r="3"/><circle cx="132" cy="85" r="3"/>
+      <circle cx="168" cy="88" r="3"/><circle cx="204" cy="86" r="3"/>
+    </g>
+    <text x="130" y="134" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="20" font-weight="600" fill="#F2F9FA">Tissue chip</text>
+  </g>
+
+  <!-- Sensor -->
+  <g transform="translate(470 70)">
+    <rect width="260" height="150" rx="22" fill="url(#glass)" stroke="#9BE6EE" stroke-width="2"/>
+    <line x1="28" y1="64" x2="232" y2="64" stroke="#A6F0CB" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.8"/>
+    <polyline points="28,100 60,96 88,84 116,72 144,62 172,68 200,64 232,63" fill="none" stroke="#6BD8EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+    <text x="232" y="54" text-anchor="end" font-family="Archivo, Arial, sans-serif" font-size="14" fill="#A6F0CB">target</text>
+    <text x="130" y="134" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="20" font-weight="600" fill="#F2F9FA">On-chip sensor</text>
+  </g>
+
+  <!-- Controller -->
+  <g transform="translate(270 310)">
+    <rect width="260" height="120" rx="22" fill="#0E7C86" fill-opacity="0.35" stroke="#6BD8EE" stroke-width="2" filter="url(#glow)"/>
+    <text x="130" y="56" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="22" font-weight="600" fill="#F2F9FA">Controller</text>
+    <text x="130" y="84" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="15" fill="#B6EDF2">model predictive control</text>
+  </g>
+
+  <!-- Loop arrows -->
+  <g fill="none" stroke="#6BD8EE" stroke-width="3.5" stroke-linecap="round" filter="url(#glow)">
+    <path d="M338 145 H458" marker-end="url(#head)"/>
+    <path d="M600 228 V370 H544" marker-end="url(#head)"/>
+    <path d="M258 370 H200 V232" marker-end="url(#head)"/>
+  </g>
+  <g font-family="Archivo, Arial, sans-serif" font-size="15" fill="#B6EDF2">
+    <text x="398" y="132" text-anchor="middle">secreted output</text>
+    <text x="614" y="304">reading</text>
+    <text x="186" y="304" text-anchor="end">flow and</text>
+    <text x="186" y="324" text-anchor="end">conditions</text>
+  </g>
+</svg>

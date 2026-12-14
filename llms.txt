@@ -1,12 +1,13 @@
 # Bhushan Research Group
 
-> Biomedical engineering research group at Illinois Institute of Technology (Illinois Tech), Chicago, led by Abhinav Bhushan, Associate Professor of Biomedical Engineering. The lab engineers microphysiological systems, organ-on-chip models and biosensors to understand how living tissue responds to microbes, nutrients and drugs.
+> Biomedical engineering research group at Illinois Institute of Technology (Illinois Tech), Chicago, led by Abhinav Bhushan, Associate Professor of Biomedical Engineering. The lab engineers microphysiological systems, tissue chips (organ-on-chip models) and biosensors to understand how living tissue responds to microbes, nutrients and drugs.
 
 ## Research
 
 - Colorectal cancer organoids cultured alongside gut microbes in microfluidic devices, to study the tumor–microbiome interface
 - A liver-on-chip with built-in sensors for continuous measurement
-- Adipose and liver tissue on chip, for insulin resistance and fatty liver disease
+- Linked mouse adipose and liver chips, for insulin resistance and fatty liver disease
+- Closed-loop control of living tissue, using on-chip sensors and model predictive control
 - Biosensors, microfabrication in polymer and metal, and computational and machine-learning methods
 
 ## Principal investigator
@@ -14,6 +15,7 @@
 Abhinav Bhushan, Associate Professor, Department of Biomedical Engineering, Illinois Institute of Technology. PhD, Louisiana State University; postdoctoral training at the University of California, Davis and Massachusetts General Hospital / Harvard Medical School. Teaches biofluid mechanics, medical devices and synthetic biology.
 
 Leadership and service:
+- Editorial Board member, Scientific Reports (since 2026)
 - Faculty advisor, Biomedical Engineering Society (BMES) student chapter, Illinois Tech
 - Founder and director, BIOMIC, a summer workshop in engineering biology with microfluidics at Illinois Tech
 - Faculty mentor, Illinois Tech iGEM synthetic biology team
@@ -34,5 +36,6 @@ Honors: NIH K99/R00 Pathway to Independence Award; NSF CAREER Award; CMBE Young 
 - [Teaching](https://bhushan-group.github.io/teaching.html)
 - [News](https://bhushan-group.github.io/news.html)
 - [Join the lab](https://bhushan-group.github.io/join.html)
+- [BIOMIC 2024 workshop](https://bhushan-group.github.io/biomic-2024.html)
 
-Contact: abhushan@iit.edu
+Contact: abhushan@illinoistech.edu

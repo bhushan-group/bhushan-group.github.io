@@ -6,7 +6,7 @@
  *   data-limit="8"         show only the newest N items
  * Each item in data/news.json has a date (2026-09-24, 2026-09 or 2026) and a
  * title, and optionally: text, category (Paper, Talk, Award, People, Grant,
- * Event, Media or Lab), image, image_alt, link, link_label,
+ * Event, Media, Service or Lab), image, image_alt, link, link_label,
  * show. Items with "show": false are drafts and are not displayed.
  * Every item gets an anchor built from its date and headline, such as
  * news.html#2026-08-six-sure-i-students-spend-the. Homepage cards link to
@@ -27,6 +27,7 @@
     grant: { label: 'Grant', icon: ['M12 21v-9', 'M12 12c0-4-3-6-7-6 0 4 3 6 7 6z', 'M12 10c0-3 2.5-5 6-5 0 3-2.5 5-6 5z'] },
     event: { label: 'Event', icon: ['M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z', 'M3 10h18', 'M8 3v4', 'M16 3v4'] },
     media: { label: 'Media', icon: ['M4 5h13v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z', 'M17 9h3v10a2 2 0 0 1-2 2', 'M7 9h7', 'M7 13h7', 'M7 17h4'] },
+    service: { label: 'Service', icon: ['M9 4h6v3H9z', 'M8 5H5v16h14V5h-3', 'M9 13l2 2 4-4'] },
     lab: { label: 'Lab', icon: ['M9 3h6', 'M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3', 'M7.5 15h9'] }
   };
 

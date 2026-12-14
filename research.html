@@ -5,9 +5,9 @@
 <script>document.documentElement.className += " js";</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research | Bhushan Research Group</title>
-<meta name="description" content="Engineer, model, measure: organ-on-chip platforms applied to microbes and colorectal cancer, liver–fat crosstalk, drug response and on-chip sensing.">
+<meta name="description" content="Engineer, model, measure, control: tissue-chip platforms applied to microbes and colorectal cancer, liver–fat crosstalk, closed-loop control, drug response and on-chip sensing.">
 <meta property="og:title" content="Research | Bhushan Research Group">
-<meta property="og:description" content="Engineer, model, measure: organ-on-chip platforms applied to microbes and colorectal cancer, liver–fat crosstalk, drug response and on-chip sensing.">
+<meta property="og:description" content="Engineer, model, measure, control: tissue-chip platforms applied to microbes and colorectal cancer, liver–fat crosstalk, closed-loop control, drug response and on-chip sensing.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://bhushan-group.github.io/assets/img/photos/organoids-crc.jpg">
 <meta name="google-site-verification" content="zZIlCNRtoEToZO5fepvjEdKskch8Lbat7TbngFcFmrY">
@@ -24,7 +24,7 @@
 
 <header class="site-header">
 <div class="wrap">
-<a class="brand" href="index.html">
+<a class="brand" href="/">
 <svg width="36" height="26" viewBox="0 0 36 26" aria-hidden="true"><rect x="1" y="1" width="34" height="24" rx="6" fill="#E1F0EF" stroke="#9FB3BC" stroke-width="1.5"></rect><path d="M7 9 H17 V17 H29" fill="none" stroke="#0E7C86" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="7" cy="9" r="2.6" fill="#0E7C86"></circle><circle cx="29" cy="17" r="2.6" fill="#C1121F"></circle></svg>
 <span class="brand-text"><span class="brand-name">Bhushan Research Group</span><span class="brand-sub">Biomedical Engineering, Illinois Institute of Technology</span></span>
 </a>
@@ -38,7 +38,7 @@
 <li class="nav-menu">
 <button type="button" class="nav-menu-btn" aria-expanded="false" aria-controls="biomic-menu">BIOMIC<svg width="11" height="7" viewBox="0 0 11 7" aria-hidden="true"><path d="M1 1.5 L5.5 5.5 L10 1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
 <ul class="nav-menu-list" id="biomic-menu">
-<li><a href="https://sites.google.com/iit.edu/eng-bio-workshop-2024/">BIOMIC 2024</a></li>
+<li><a href="biomic-2024.html">BIOMIC 2024</a></li>
 </ul>
 </li>
 <li><a class="nav-cta" href="join.html">Join the lab</a></li>
@@ -60,15 +60,19 @@
 <div class="research-intro">
 <div>
 <h3>Engineer</h3>
-<p>Microfluidic and organ-on-chip platforms that set the conditions living tissue experiences.</p>
+<p>Microfluidic platforms and tissue chips that set the conditions living tissue experiences.</p>
 </div>
 <div>
 <h3>Model</h3>
-<p>Human tissues and organoids, grown alone or with microbes.</p>
+<p>Tissue chips and organoids, alone or with live bacteria: intestinal epithelium, colon organoids, mouse liver–adipose chips, and patient-derived pancreatic cancer cells.</p>
 </div>
 <div>
 <h3>Measure</h3>
 <p>Continuous on-chip sensors that track what tissue secretes, such as albumin and cholesterol, over time.</p>
+</div>
+<div>
+<h3>Control</h3>
+<p>Closed-loop regulation of living tissue, using on-chip sensors and model predictive control.</p>
 </div>
 </div>
 <figure class="figure-wide">
@@ -83,7 +87,7 @@
 <img class="theme-img" src="assets/img/photos/organoid-bacteria.jpg" alt="Brightfield image of an organoid with fluorescent bacteria nearby" loading="lazy">
 <h2>Microbes and colorectal cancer</h2>
 <div class="prose">
-<p>The colon is lined by epithelium that lives in constant contact with bacteria and the molecules they make. We build colon organoid models and microfluidic chips in which living bacteria and human epithelium share the same space, so their interactions can be controlled and measured.</p>
+<p>The colon is lined by epithelium that lives in constant contact with bacteria and the molecules they make. We build colon organoid models and microfluidic chips in which living bacteria and intestinal epithelium share the same space, so their interactions can be controlled and measured.</p>
 <p>Current work asks how bile salts, bacterial enzymes such as bile salt hydrolase, and other microbial metabolites influence bacterial colonization, host signaling and tumor behavior in colorectal cancer organoids.</p>
 </div>
 </div>
@@ -93,7 +97,7 @@
 <li class="pub">
 <span class="pub-year">2026</span>
 <div class="pub-body">
-<p class="pub-title"><a href="https://doi.org/10.1007/s10439-026-04226-2">Bile salts and bacterial bile salt hydrolase activity differentially influence <em>Escherichia coli</em> colonization and FXR signaling in colorectal cancer organoids</a></p>
+<p class="pub-title"><a href="https://doi.org/10.1007/s10439-026-04226-2">Bile salts and bacterial bile salt hydrolase activity influence <em>Escherichia coli</em> colonization and FXR signaling in colorectal cancer organoids</a></p>
 <p class="pub-authors">Dasgupta I, Brevi A, Ma Y, Rangineni DP, Duran M, Zarrinpar A, <strong>Bhushan A</strong></p>
 <p class="pub-venue"><em>Annals of Biomedical Engineering</em> 2026</p>
 <p class="pub-doi"><a href="https://doi.org/10.1007/s10439-026-04226-2">doi.org/10.1007/s10439-026-04226-2</a></p>
@@ -134,7 +138,7 @@
 <img class="theme-img" src="assets/img/photos/adipocytes.jpg" alt="Fluorescence image of adipocytes cultured on a chip" loading="lazy">
 <h2>Liver–fat crosstalk</h2>
 <div class="prose">
-<p>Fat tissue and the liver signal to each other constantly, and that conversation goes wrong in insulin resistance and fatty liver disease. We culture adipose and liver tissues on chip to study it with human and primary cells under flow.</p>
+<p>Fat tissue and the liver signal to each other constantly, and that conversation goes wrong in insulin resistance and fatty liver disease. We study it on linked mouse adipose and liver chips under flow.</p>
 <p>Our perfused adipose tissue-chips carry preadipocytes differentiated into adipocytes, and adipocytes made insulin resistant. The insulin-resistant adipocytes take up less fatty acid, and rosiglitazone restores uptake. Our liver constructs combine several cell types, stay functional for weeks, and can be made insulin resistant to test strategies that restore insulin response.</p>
 </div>
 </div>
@@ -184,6 +188,32 @@
 <p class="pub-authors">Prodanov L, Jindal R, Bale SS, Hegde M, McCarty WJ, Golberg I, <strong>Bhushan A</strong>, Yarmush ML, Usta OB</p>
 <p class="pub-venue"><em>Biotechnology and Bioengineering</em> 113(1): 241–246, 2015</p>
 <p class="pub-doi"><a href="https://doi.org/10.1002/bit.25700">doi.org/10.1002/bit.25700</a></p>
+</div>
+</li>
+</ol>
+</div>
+</section>
+<section class="theme-block" id="control">
+<div>
+<h2>Closed-loop control of living tissue</h2>
+<div class="prose">
+<p>Our on-chip sensors report tissue function continuously. We are now closing the loop. With NSF support, we are building an organ-on-a-controller: a liver microphysiological system with integrated sensors, in which a model predictive controller adjusts culture conditions to hold tissue function at a target. The platform is built to generalize to other tissue chips.</p>
+</div>
+</div>
+<div id="ai-design">
+<h2>AI-guided biological design</h2>
+<div class="prose">
+<p>We use machine learning alongside experiments. A 2026 preprint evaluates zero-shot genomic language models for designing synthetic promoters in <em>E. coli</em>.</p>
+</div>
+<p class="label" style="margin-top: 28px">Preprint</p>
+<ol class="pub-list compact">
+<li class="pub">
+<span class="pub-year">2026</span>
+<div class="pub-body">
+<p class="pub-title"><a href="https://doi.org/10.5281/zenodo.19665707">Zero-shot foundation models enable in silico directed evolution of high-fitness synthetic promoters</a></p>
+<p class="pub-authors"><strong>Bhushan A</strong></p>
+<p class="pub-venue">Preprint, <em>Zenodo</em> 2026</p>
+<p class="pub-doi"><a href="https://doi.org/10.5281/zenodo.19665707">doi.org/10.5281/zenodo.19665707</a></p>
 </div>
 </li>
 </ol>
@@ -241,7 +271,7 @@
 <span class="pub-year">2013</span>
 <div class="pub-body">
 <p class="pub-title"><a href="https://doi.org/10.1186/scrt377">Towards a three-dimensional microfluidic liver platform for predicting drug efficacy and toxicity in humans</a></p>
-<p class="pub-authors"><strong>Bhushan A</strong>, Senutovitch N, Bale SS, McCarty WJ, Hegde M, Jindal R, Golberg I, Berk Usta O, Yarmush ML, Vernetti L, Gough A, Bakan A, Shun T, Biasio R, Lansing Taylor D</p>
+<p class="pub-authors"><strong>Bhushan A</strong>, Senutovitch N, Bale SS, McCarty WJ, Hegde M, Jindal R, Golberg I, Usta OB, Yarmush ML, Vernetti L, Gough A, Bakan A, Shun TY, DeBiasio R, Taylor DL</p>
 <p class="pub-venue"><em>Stem Cell Research &amp; Therapy</em> 4(S1): S16, 2013</p>
 <p class="pub-doi"><a href="https://doi.org/10.1186/scrt377">doi.org/10.1186/scrt377</a></p>
 </div>
@@ -255,7 +285,7 @@
 <h2>On-chip sensing</h2>
 <div class="prose">
 <p>Tissue on a chip changes over days and weeks, and the small volumes make proteins and small molecules hard to measure. We build assays into the chip that read out what cells secrete in real time, without stopping the experiment. Bead-based assays run in line with the culture chamber and measure secreted proteins and metabolites, such as albumin and cholesterol.</p>
-<p>Measuring over time turns an organ-on-chip from a single snapshot into a record of how tissue responds to drugs, microbes and nutrients.</p>
+<p>Measuring over time turns a tissue chip from a single snapshot into a record of how tissue responds to drugs, microbes and nutrients.</p>
 </div>
 </div>
 <div>
@@ -319,6 +349,21 @@
 </ul>
 </div>
 </section>
+<section class="theme-block" id="funding">
+<div>
+<h2>Current support</h2>
+<ul class="plain-list">
+<li>National Science Foundation, <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2545233">award 2545233</a> (PI)</li>
+<li>National Science Foundation CAREER, <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2240045">award 2240045</a> (PI)</li>
+</ul>
+</div>
+<div>
+<h2>Past support</h2>
+<div class="prose">
+<p>NIH (U01CA265719, Co-I; K99/R00), University of Chicago Diabetes Research and Training Center, Rush Alzheimer’s Disease Center, and the Nayar Prize (Illinois Tech).</p>
+</div>
+</div>
+</section>
 </div>
 
 </main>
@@ -332,7 +377,7 @@
 </div>
 <div>
 <h2>Contact</h2>
-<p>Abhinav Bhushan<br><a href="mailto:abhushan@iit.edu">abhushan@iit.edu</a><br><a href="https://www.linkedin.com/in/abhinavphd">LinkedIn</a></p>
+<p>Abhinav Bhushan<br><a href="mailto:abhushan@illinoistech.edu">abhushan@illinoistech.edu</a><br><a href="https://www.linkedin.com/in/abhinavphd">LinkedIn</a></p>
 </div>
 <div>
 <h2>More</h2>
@@ -346,6 +391,7 @@
 </div>
 </footer>
 <script src="assets/js/nav.js" defer></script>
+<script src="assets/js/track.js" defer></script>
 
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f63998ee8e5a4acb979db13249c20d64"}'></script>
 </body>

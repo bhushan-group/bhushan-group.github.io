@@ -111,7 +111,7 @@ VIDEOS = [
  dict(id="4gC0glk5DKs", title="Personalized organ-chip to battle one of the deadliest cancers"),
 ]
 # Workshops in the BIOMIC menu. Add a line here when the next one has a page.
-BIOMIC = [("BIOMIC 2024", "https://sites.google.com/iit.edu/eng-bio-workshop-2024/")]
+BIOMIC = [("BIOMIC 2024", "https://bhushan-group.github.io/biomic-2024.html")]
 
 NAV = [("research", "Research", "research.html"), ("publications", "Publications", "publications.html"),
        ("news", "News", "news.html"), ("people", "People", "people.html"), ("teaching", "Teaching", "teaching.html")]
@@ -183,7 +183,7 @@ T["base.html"] = r'''<!doctype html>
 </div>
 <div>
 <h2>Contact</h2>
-<p>Abhinav Bhushan<br><a href="mailto:abhushan@iit.edu">abhushan@iit.edu</a><br><a href="https://www.linkedin.com/in/abhinavphd">LinkedIn</a></p>
+<p>Abhinav Bhushan<br><a href="mailto:abhushan@illinoistech.edu">abhushan@illinoistech.edu</a><br><a href="https://www.linkedin.com/in/abhinavphd">LinkedIn</a></p>
 </div>
 <div>
 <h2>More</h2>
@@ -460,7 +460,7 @@ T["people.html"] = r'''{% extends "base.html" %}
 <h2>Abhinav Bhushan</h2>
 <p class="pi-role">Associate Professor, Biomedical Engineering</p>
 <div class="links-row">
-<a class="text-link" href="mailto:abhushan@iit.edu">abhushan@iit.edu</a>
+<a class="text-link" href="mailto:abhushan@illinoistech.edu">abhushan@illinoistech.edu</a>
 <a class="text-link" href="https://www.linkedin.com/in/abhinavphd">LinkedIn</a>
 </div>
 <div class="prose">
@@ -497,7 +497,7 @@ T["join.html"] = r'''{% extends "base.html" %}
 <div class="wrap">
 <h1>Join the lab</h1>
 <p class="lede">We welcome PhD, master's and undergraduate researchers and postdocs who want to work where engineering, biology and computation meet.</p>
-<div class="actions"><a class="btn btn-light" href="mailto:abhushan@iit.edu">Email Prof. Bhushan</a></div>
+<div class="actions"><a class="btn btn-light" href="mailto:abhushan@illinoistech.edu">Email Prof. Bhushan</a></div>
 </div>
 </section>
 <section class="section" style="padding-top: 64px">
@@ -507,7 +507,7 @@ T["join.html"] = r'''{% extends "base.html" %}
 <h2 style="margin-bottom: 24px">Positions</h2>
 <div class="prose">
 <p>The lab has positions for highly motivated undergraduate and graduate students and postdocs interested in multidisciplinary training at the intersection of engineering, biology and medicine. Projects center on microfluidic platforms and biomedical devices for diagnostic and therapeutic applications, and span a wide range of research topics.</p>
-<p>To ask about openings, <a href="mailto:abhushan@iit.edu">email Prof. Bhushan</a> with a short description of your background and the kind of work you would like to do.</p>
+<p>To ask about openings, <a href="mailto:abhushan@illinoistech.edu">email Prof. Bhushan</a> with a short description of your background and the kind of work you would like to do.</p>
 </div>
 </div>
 <img src="assets/img/photos/group-dinner.jpg" alt="Lab members sharing a meal together" loading="lazy">
