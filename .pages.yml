@@ -36,7 +36,7 @@ content:
         required: true
         description: Sets the colour and icon on the site.
         options:
-          values: [Paper, Talk, Award, People, Grant, Event, Media, Lab]
+          values: [Paper, Talk, Award, People, Grant, Event, Media, Service, Lab]
       - name: title
         label: Headline
         type: string
